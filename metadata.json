@@ -1,0 +1,6 @@
+{
+  "name": "Magic Meme Generator",
+  "description": "An AI-powered meme generator that uses Gemini to analyze images and suggest funny captions, or generate brand new meme backgrounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
